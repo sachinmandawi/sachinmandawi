@@ -19,9 +19,61 @@
 
 ---
 
-### 🚀 Featured Open-Source Projects
+### 📱 Featured Android Apps
 
-- ✨ **[CleanBar](https://github.com/sachinmandawi/CleanBar)** — Minimalist Android status bar manager built with Kotlin & Shizuku to declutter system icons cleanly.
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="33%" valign="top">
+        <a href="https://github.com/sachinmandawi/CleanBar">
+          <img src="https://raw.githubusercontent.com/sachinmandawi/CleanBar/main/assets/app_logo.png" width="76" height="76" alt="CleanBar" />
+        </a>
+        <br />
+        <b><a href="https://github.com/sachinmandawi/CleanBar">CleanBar</a></b>
+        <br />
+        <a href="https://github.com/sachinmandawi/CleanBar/releases/latest"><img src="https://img.shields.io/github/v/release/sachinmandawi/CleanBar?style=flat-square&color=529CCA&label=" alt="CleanBar release" /></a>
+        <a href="https://github.com/sachinmandawi/CleanBar/stargazers"><img src="https://img.shields.io/github/stars/sachinmandawi/CleanBar?style=flat-square&color=3DDC84" alt="CleanBar stars" /></a>
+        <br />
+        <sub>1-Tap Status Bar & System Icon Hider powered by Shizuku. Hide clock, battery, and icons with zero root.</sub>
+        <br /><br />
+        <a href="https://github.com/sachinmandawi/CleanBar/releases/latest"><b>Download APK</b></a>
+      </td>
+      <td align="center" width="33%" valign="top">
+        <a href="https://github.com/sachinmandawi/NetCordon">
+          <img src="https://raw.githubusercontent.com/sachinmandawi/NetCordon/main/public/logo.png" width="76" height="76" alt="NetCordon" />
+        </a>
+        <br />
+        <b><a href="https://github.com/sachinmandawi/NetCordon">NetCordon</a></b>
+        <br />
+        <a href="https://github.com/sachinmandawi/NetCordon/releases/latest"><img src="https://img.shields.io/github/v/release/sachinmandawi/NetCordon?style=flat-square&color=FF6060&label=" alt="NetCordon release" /></a>
+        <a href="https://github.com/sachinmandawi/NetCordon/stargazers"><img src="https://img.shields.io/github/stars/sachinmandawi/NetCordon?style=flat-square&color=3DDC84" alt="NetCordon stars" /></a>
+        <br />
+        <sub>Rootless Android firewall powered by Shizuku. Auto-cuts background traffic on app close. Zero root, zero VPN.</sub>
+        <br /><br />
+        <a href="https://github.com/sachinmandawi/NetCordon/releases/latest"><b>Download APK</b></a>
+      </td>
+      <td align="center" width="33%" valign="top">
+        <a href="https://github.com/sachinmandawi/Notispool">
+          <img src="https://raw.githubusercontent.com/sachinmandawi/Notispool/main/assets/icon-512.png" width="76" height="76" alt="Notispool" />
+        </a>
+        <br />
+        <b><a href="https://github.com/sachinmandawi/Notispool">Notispool</a></b>
+        <br />
+        <a href="https://github.com/sachinmandawi/Notispool/releases/latest"><img src="https://img.shields.io/github/v/release/sachinmandawi/Notispool?style=flat-square&color=3DDC84&label=" alt="Notispool release" /></a>
+        <a href="https://github.com/sachinmandawi/Notispool/stargazers"><img src="https://img.shields.io/github/stars/sachinmandawi/Notispool?style=flat-square&color=529CCA" alt="Notispool stars" /></a>
+        <br />
+        <sub>Save every notification privately and recover deleted messages — no blue ticks.</sub>
+        <br /><br />
+        <a href="https://github.com/sachinmandawi/Notispool/releases/latest"><b>Download APK</b></a>
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
+
+### 🚀 More Open-Source Projects
+
 - 📝 **[PantherNote](https://github.com/sachinmandawi/panthernote)** — Rich notebook and productivity web app with voice typing, tables, mathematical formulas, and PDF export.
 - 🔒 **[Orbit Hide](https://github.com/sachinmandawi/orbit-hide)** — System-level Android app hider and privacy utility powered by Shizuku.
 - 💰 **[Pocket Budget](https://github.com/sachinmandawi/pocket-budget-app)** — Lightweight personal expense tracker and daily budget manager.
