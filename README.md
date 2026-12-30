@@ -84,3 +84,9 @@
 - **Android & Mobile:** Kotlin, Jetpack Compose, Android SDK, Shizuku API
 - **Web & Scripting:** TypeScript, JavaScript, HTML5, CSS3, Python
 - **Portfolio & Photography:** [https://sachinmandawi.com](https://sachinmandawi.com)
+
+---
+
+### ☕ Support
+
+CleanBar, NetCordon and Notispool are free and open source. If they helped you, you can support my work on [Buy Me a Coffee](https://buymeacoffee.com/smandavi202). Thank you!
